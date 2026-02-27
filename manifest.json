@@ -1,0 +1,18 @@
+{
+  "name": "SatTrack Monitoramento Satélite",
+  "short_name": "SatTrack",
+  "description": "Monitoramento em tempo real via satélite",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#2ecc71",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
